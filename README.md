@@ -28,7 +28,7 @@ This project analyzes retail sales data using Python to identify business trends
 - Top products can support inventory and pricing decisions
 
 ## Dashboard Preview
-(Add your sales_dashboard.png image here after uploading to GitHub)
+![Sales Dashboard](sales_dashboard.png)
 
 ## Skills Demonstrated
 - Data Cleaning
